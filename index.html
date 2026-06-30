@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe - Player vs AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Tic Tac Toe</h1>
+            <p class="subtitle">Player vs AI</p>
+        </header>
+
+        <!-- Difficulty Selector -->
+        <div class="difficulty-selector">
+            <label for="difficultyDropdown">Difficulty:</label>
+            <select id="difficultyDropdown">
+                <option value="easy">Easy</option>
+                <option value="medium">Medium</option>
+                <option value="impossible" selected>Impossible</option>
+            </select>
+            <button class="mute-btn" id="muteBtn" title="Toggle Sound">🔊</button>
+        </div>
+
+        <!-- Scoreboard -->
+        <div class="scoreboard">
+            <div class="score-item">
+                <span class="score-label">Player (X)</span>
+                <span class="score-value" id="playerScore">0</span>
+            </div>
+            <div class="score-divider">|</div>
+            <div class="score-item">
+                <span class="score-label">AI (O)</span>
+                <span class="score-value" id="aiScore">0</span>
+            </div>
+        </div>
+
+        <!-- Status Text -->
+        <div class="status" id="status">Your Turn</div>
+
+        <!-- Game Grid -->
+        <div class="game-grid" id="gameGrid">
+            <div class="cell" data-index="0"></div>
+            <div class="cell" data-index="1"></div>
+            <div class="cell" data-index="2"></div>
+            <div class="cell" data-index="3"></div>
+            <div class="cell" data-index="4"></div>
+            <div class="cell" data-index="5"></div>
+            <div class="cell" data-index="6"></div>
+            <div class="cell" data-index="7"></div>
+            <div class="cell" data-index="8"></div>
+        </div>
+
+        <!-- Restart Button -->
+        <button class="restart-btn" id="restartBtn">Restart Game</button>
+    </div>
+
+    <!-- Winning Modal -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal-content">
+            <div class="emoji" id="modalEmoji">🎉</div>
+            <h2 id="modalTitle">You Won!</h2>
+            <p id="modalMessage">Congratulations on your victory!</p>
+            <div class="modal-actions">
+                <button class="modal-btn continue" id="modalContinue">Continue</button>
+                <button class="modal-btn reset" id="modalReset">Reset Scores</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
